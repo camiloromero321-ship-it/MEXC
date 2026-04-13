@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Propuesta Premium: Bruder x MEXC</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Fuentes Originales (Premium) -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            gold: '#D4AF37',
+                            dark: '#0f0f0f',
+                            gray: '#1a1a1a',
+                            light: '#f4f4f4',
+                            mexc: '#00AB9F' 
+                        },
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Lato"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #0f0f0f;
+            color: #f4f4f4;
+        }
+        .text-gold { color: #D4AF37; }
+        .bg-gold { background-color: #D4AF37; }
+        .border-gold { border-color: #D4AF37; }
+        .text-mexc { color: #00AB9F; }
+        .bg-mexc { background-color: #00AB9F; }
+        
+        .gradient-overlay {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.3) 0%, rgba(15,15,15,0.9) 90%, #0f0f0f 100%);
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .logo-text {
+            font-family: 'Lato', sans-serif;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+
+        /* FILTRO LUXURY */
+        .luxury-img {
+            filter: brightness(0.85) contrast(1.1) saturate(0.9) sepia(0.1);
+            transition: all 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .luxury-img:hover {
+            filter: brightness(1) contrast(1) saturate(1) sepia(0);
+        }
+
+        .logo-white {
+            filter: brightness(0) invert(1) !important;
+            -webkit-filter: brightness(0) invert(1) !important;
+        }
+        .mexc-glow {
+            box-shadow: 0 0 20px rgba(0, 171, 159, 0.2);
+        }
+    </style>
+</head>
+<body class="antialiased font-sans">
+
+    <!-- Hero Section -->
+    <section class="relative h-screen min-h-[800px] flex items-center justify-center overflow-hidden">
+        <!-- Background Image -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://www.bruder.com.co/wp-content/uploads/bruder-cerveceria-pubs-bogota.jpg" alt="Bruder Venue" class="w-full h-full object-cover object-center scale-105 animate-[pulse_10s_ease-in-out_infinite] luxury-img">
+            <div class="absolute inset-0 bg-black/60"></div>
+            <div class="absolute inset-0 gradient-overlay"></div>
+        </div>
+
+        <!-- Header Logos -->
+        <div class="absolute top-0 left-0 w-full p-8 md:p-12 z-20 flex justify-between items-start">
+            <img class="h-20 md:h-28 w-auto opacity-100 drop-shadow-2xl" src="https://www.bruder.com.co/wp-content/uploads/bruder-cerveceria-logo-w.png" alt="Bruder">
+            <div class="flex flex-col items-end">
+                <span class="text-[10px] tracking-[0.3em] text-gold uppercase mb-3 opacity-90">Propuesta Exclusiva Para</span>
+                <!-- Logo MEXC Blanco -->
+                <div class="flex items-center justify-center">
+                    <img src="https://assets.bitdegree.org/images/mexc-review-square-logo.png?tr=w-250" 
+                         alt="MEXC Logo" 
+                         class="h-16 md:h-24 w-auto object-contain drop-shadow-lg logo-white transition-opacity duration-500"
+                         style="min-width: 60px;">
+                </div>
+            </div>
+        </div>
+
+        <div class="relative z-10 max-w-5xl mx-auto px-6 text-center mt-20">
+            <div class="mb-6 inline-block">
+                <span class="py-1 px-3 border border-white/20 rounded-full text-xs tracking-[0.3em] uppercase text-gray-300 bg-black/30 backdrop-blur-sm">Global Exchange / Community / VIP Networking</span>
+            </div>
+            
+            <h1 class="font-serif text-5xl md:text-7xl lg:text-8xl text-white mb-6 leading-tight">
+                Trading y Networking <span class="italic text-gold">Al Siguiente Nivel</span>
+            </h1>
+            
+            <div class="max-w-3xl mx-auto mb-10">
+                <p class="text-lg md:text-xl text-gray-200 font-light tracking-wide leading-relaxed">
+                    En <span class="text-gold font-normal">Bruder</span>, creamos el entorno ideal para que los <strong>Traders y Afiliados de MEXC</strong> compartan estrategias y celebren sus ganancias con la mejor gastronomía artesanal.
+                </p>
+                <div class="mt-6 flex items-center justify-center gap-2 text-gold/80 text-sm tracking-[0.2em] uppercase">
+                    <i data-lucide="map-pin" class="w-4 h-4"></i>
+                    <span>Zona T - Calle 83 # 12 A 11, Bogotá</span>
+                </div>
+            </div>
+
+            <div class="flex flex-col md:flex-row gap-6 justify-center">
+                <a href="#propuesta1" class="group relative px-8 py-4 bg-gold text-brand-dark font-bold text-sm tracking-widest uppercase overflow-hidden transition-all hover:bg-white">
+                    <span class="relative z-10">Explorar Propuestas</span>
+                </a>
+                <a href="#contacto" class="group px-8 py-4 border border-white/30 text-white font-bold text-sm tracking-widest uppercase hover:bg-brand-mexc hover:border-brand-mexc transition-all">
+                    Contacto Directo
+                </a>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce z-20">
+            <i data-lucide="chevron-down" class="w-6 h-6 text-white/50"></i>
+        </div>
+    </section>
+
+    <!-- La Experiencia Bruder x MEXC -->
+    <section id="experiencia" class="py-32 bg-brand-dark relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                <div class="order-2 md:order-1">
+                    <h2 class="font-serif text-4xl md:text-5xl text-white mb-8">
+                        Eficiencia <span class="text-mexc italic">& Pasión</span>
+                    </h2>
+                    <p class="text-gray-400 leading-relaxed mb-6 font-light text-lg">
+                        MEXC es conocido por su velocidad y gran oferta de activos. Nuestra propuesta para sus Meetups refleja esa agilidad: servicio premium, conectividad total y un ambiente que inspira confianza.
+                    </p>
+                    <ul class="space-y-6 mt-10">
+                        <li class="flex items-start group">
+                            <span class="h-px w-8 bg-brand-mexc mt-3 mr-4 transition-all group-hover:w-16"></span>
+                            <div>
+                                <h4 class="text-white text-lg font-serif">Brindis "Bullish"</h4>
+                                <p class="text-sm text-gray-500 mt-1">Cervezas Bruder galardonadas, perfectas para celebrar el cierre de una posición exitosa.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start group">
+                            <span class="h-px w-8 bg-brand-mexc mt-3 mr-4 transition-all group-hover:w-16"></span>
+                            <div>
+                                <h4 class="text-white text-lg font-serif">Conexión con el Mercado</h4>
+                                <p class="text-sm text-gray-500 mt-1">Espacios diseñados para visualizar gráficas y operar mientras se disfruta de un catering de autor.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="order-1 md:order-2 grid grid-cols-2 gap-4">
+                    <div class="space-y-4 mt-8">
+                        <img src="https://www.bruder.com.co/wp-content/uploads/bruder-cerveceria-pubs-tunja.jpg" alt="Local Bruder" class="w-full h-64 object-cover rounded-sm luxury-img shadow-2xl">
+                        <div class="p-4 glass-panel text-center border-t-2 border-brand-mexc">
+                            <span class="text-mexc text-2xl font-serif block">Fast & Secure</span>
+                            <span class="text-[10px] uppercase tracking-widest text-gray-400">Trading Atmosphere</span>
+                        </div>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="p-6 bg-white/5 backdrop-blur-sm border border-white/10 rounded-sm flex flex-col justify-center items-center">
+                            <img src="https://www.bruder.com.co/wp-content/uploads/bruder-cerveceria-premios-monde-selection.png" alt="Premios" class="h-16 w-auto mb-2">
+                            <span class="text-[9px] text-gray-500 uppercase">Calidad de Clase Mundial</span>
+                        </div>
+                        <!-- NUEVA IMAGEN DE CERVEZA -->
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAF449KkyRF7NXXrjKZldVK8cgDex18nioTfyQnsAvKHv_OIfECkCK-89ke_DkqujGXwWmn240jpSgPLFWkL-ZQR7Y5WMmVJ0fEBqF36nfhBQBIdmbXIlz4q3H16V8vt_ytL9KbSXDQEAXi6=s1360-w1360-h1020-rw" alt="Cerveza Bruder Premium" class="w-full h-80 object-cover rounded-sm luxury-img shadow-2xl">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Espacios para la Comunidad MEXC -->
+    <section class="py-24 bg-black border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-mexc text-xs font-bold tracking-[0.2em] uppercase">Infraestructura</span>
+                <h2 class="font-serif text-4xl text-white mt-4">Nuestras Instalaciones en Bogotá</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Zona Lounge Actualizada -->
+                <div class="group relative overflow-hidden h-96 rounded-sm">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAFyLONfkzM2jkTjAZVUZHUe18imfj6J8jdeWArhbDusWqwChUje-4SBRHItYX-51RMbftTJd4dEloEAS8eem_ohIE0Pag8Yg1T3g2lT_KDBla0Rt2IZkGTnYYPZvnrLu_7iEoJZ=s1360-w1360-h1020-rw" alt="Zona Lounge Bruder" class="w-full h-full object-cover luxury-img">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/10 transition-all duration-500"></div>
+                    <div class="absolute bottom-6 left-6">
+                        <p class="text-white font-serif text-xl">Zona Lounge & VIP</p>
+                    </div>
+                </div>
+                
+                <!-- Meetups Actualizada -->
+                <div class="group relative overflow-hidden h-96 rounded-sm">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAGAGxfuv-1NN4Vsd7m5ggs0PsFUxE4KlI9Gi5YIHSCyuakhXfm3e4xDQQ6HYeqWBD954GXK-uFUi3yvU4Fi8QmZUwUnDMyJbfMzHgqSfK6z1nvkU5vWhvoOnm847cRsPe3pHp_b8r5Q8xHb=w141-h235-n-k-no-nu" alt="Meetups y Workshops Bruder" class="w-full h-full object-cover luxury-img">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/10 transition-all duration-500"></div>
+                    <div class="absolute bottom-6 left-6">
+                        <p class="text-white font-serif text-xl">Meetups & Workshops</p>
+                    </div>
+                </div>
+
+                <!-- Barra de Especialidad Actualizada -->
+                <div class="group relative overflow-hidden h-96 rounded-sm">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAFazBgJhho27ii3UI1rkQLgnJNql4CQPsCGPL3v2MKC095__iueE4d08CbyIpnEF9bhs8pOxtQF5T2WcFs_Rs11lETT17c0UUNIeTLcSq4L_EE9QvHNC10EcKlifCLu80ZO-_CmrnhA6WON=s1360-w1360-h1020-rw" alt="Barra de Especialidad Bruder" class="w-full h-full object-cover luxury-img">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/10 transition-all duration-500"></div>
+                    <div class="absolute bottom-6 left-6">
+                        <p class="text-white font-serif text-xl">Barra de Especialidad</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Específicos -->
+    <section class="py-24 bg-brand-gray border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-8 hover:bg-white/5 transition duration-500 border border-transparent hover:border-brand-mexc/30 group">
+                    <i data-lucide="monitor" class="w-10 h-10 text-mexc mb-6 group-hover:scale-110 transition-transform"></i>
+                    <h3 class="text-xl font-serif text-white mb-3">Branding MEXC</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Pantallas 4K disponibles para proyectar el dashboard de MEXC, tutoriales o anuncios de nuevos listings.</p>
+                </div>
+                
+                <div class="p-8 hover:bg-white/5 transition duration-500 border border-transparent hover:border-brand-mexc/30 group">
+                    <i data-lucide="zap" class="w-10 h-10 text-mexc mb-6 group-hover:scale-110 transition-transform"></i>
+                    <h3 class="text-xl font-serif text-white mb-3">Conexión de Baja Latencia</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Fibra óptica dedicada para asegurar que ninguna orden se pierda durante el evento.</p>
+                </div>
+                <div class="p-8 hover:bg-white/5 transition duration-500 border border-transparent hover:border-brand-mexc/30 group">
+                    <i data-lucide="users" class="w-10 h-10 text-mexc mb-6 group-hover:scale-110 transition-transform"></i>
+                    <h3 class="text-xl font-serif text-white mb-3">Privacidad VIP</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Zonas exclusivas para reuniones privadas con KOLs o grandes poseedores de MX Token.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROPUESTA 1 -->
+    <section id="propuesta1" class="py-32 relative bg-black overflow-hidden border-t border-white/10">
+        <div class="max-w-6xl mx-auto px-6 relative z-10">
+            <div class="mb-10 text-center md:text-left">
+                <span class="text-brand-mexc text-xs font-bold tracking-[0.2em] uppercase">Pack Comunidad</span>
+                <h2 class="font-serif text-4xl text-white mt-2">MEXC Crypto & Beer</h2>
+            </div>
+
+            <div class="flex flex-col md:flex-row shadow-2xl bg-brand-gray border border-white/5">
+                <div class="md:w-3/5 p-12 md:p-16 relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-32 h-32 bg-brand-mexc/10 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2"></div>
+                    
+                    <h3 class="text-gold text-sm tracking-[0.3em] uppercase mb-2">Inversión por Persona</h3>
+                    <div class="flex items-baseline mb-8">
+                        <span class="font-serif text-7xl text-white">$32</span>
+                        <span class="text-xl text-gray-400 ml-2 font-light">USD</span>
+                    </div>
+
+                    <div class="space-y-8">
+                        <div class="flex gap-6">
+                            <span class="text-2xl font-serif text-mexc">01</span>
+                            <div>
+                                <h4 class="text-white text-lg uppercase tracking-wider mb-2">Barra Libre de Autor</h4>
+                                <p class="text-gray-400 font-light text-sm">2 Unidades de Cerveza Bruder (Premium Ale, Maracuyá o Chocolate) o bebidas sin alcohol.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-6">
+                            <span class="text-2xl font-serif text-mexc">02</span>
+                            <div>
+                                <h4 class="text-white text-lg uppercase tracking-wider mb-2">Menú Fast-Trading</h4>
+                                <p class="text-gray-400 font-light text-sm">Hamburguesa artesanal Bruder Clásica o Snack Vegano + Acompañamiento.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="md:w-2/5 bg-mexc p-12 md:p-16 flex flex-col justify-center text-white relative">
+                    <h3 class="font-serif text-3xl mb-8 relative z-10">Beneficio Exclusivo</h3>
+                    <div class="space-y-8 relative z-10">
+                        <div class="border-b border-white/20 pb-6">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="font-bold text-sm uppercase tracking-wide">Grupos +50 Pax</span>
+                                <i data-lucide="check-circle" class="w-6 h-6"></i>
+                            </div>
+                            <p class="text-4xl font-serif mt-2 tracking-tight">VENUE FREE</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-sm uppercase tracking-wide mb-3 flex items-center gap-2">
+                                <i data-lucide="clock" class="w-4 h-4"></i> Franja Sugerida
+                            </h4>
+                            <p class="font-serif text-lg leading-none">After Market (L-J)</p>
+                            <p class="text-sm opacity-90 mt-1">18:00 PM - 01:00 AM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROPUESTA 2 -->
+    <section id="propuesta2" class="py-32 relative bg-brand-dark overflow-hidden border-t border-white/5">
+        <div class="max-w-6xl mx-auto px-6 relative z-10">
+            <div class="mb-10 text-center md:text-left">
+                <span class="text-brand-mexc text-xs font-bold tracking-[0.2em] uppercase">Pack Business</span>
+                <h2 class="font-serif text-4xl text-white mt-2">MEXC VIP Luncheon</h2>
+            </div>
+
+            <div class="flex flex-col md:flex-row shadow-2xl bg-brand-gray border border-white/5">
+                <div class="md:w-3/5 p-12 md:p-16 relative overflow-hidden">
+                    <h3 class="text-gold text-sm tracking-[0.3em] uppercase mb-2">Inversión Corporativa</h3>
+                    <div class="flex items-baseline mb-8">
+                        <span class="font-serif text-7xl text-white">$40</span>
+                        <span class="text-xl text-gray-400 ml-2 font-light">USD</span>
+                    </div>
+
+                    <div class="space-y-8">
+                        <div class="flex gap-6">
+                            <span class="text-2xl font-serif text-mexc">01</span>
+                            <div>
+                                <h4 class="text-white text-lg uppercase tracking-wider mb-2">Almuerzo 3 Tiempos</h4>
+                                <ul class="text-gray-400 font-light text-sm space-y-1">
+                                    <li>• Entrada de la casa</li>
+                                    <li>• Plato Fuerte Premium</li>
+                                    <li>• Bebida de Autor</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="flex gap-6">
+                            <span class="text-2xl font-serif text-mexc">02</span>
+                            <div>
+                                <h4 class="text-white text-lg uppercase tracking-wider mb-2">Soporte Técnico</h4>
+                                <p class="text-gray-400 font-light text-sm">Sistema de audio y pantallas para workshops.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="md:w-2/5 bg-gold p-12 md:p-16 flex flex-col justify-center text-brand-dark">
+                    <h3 class="font-serif text-3xl mb-8">Uso Corporativo</h3>
+                    <div class="space-y-8">
+                        <div>
+                            <span class="font-bold text-sm uppercase tracking-wide">Horario</span>
+                            <p class="font-serif text-lg leading-none">Lunes a Domingo</p>
+                            <p class="text-sm opacity-80 mt-1">12:00 PM - 05:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer & Contacto -->
+    <footer id="contacto" class="bg-black py-20 border-t border-white/5 text-center">
+        <div class="max-w-3xl mx-auto px-6">
+            <h2 class="font-serif text-4xl text-white mb-6">Impulsemos la Comunidad MEXC</h2>
+            
+            <form class="max-w-md mx-auto space-y-4 text-left bg-brand-gray/50 p-8 border border-white/5 mb-10">
+                <div>
+                    <label class="block text-gold text-xs tracking-widest uppercase mb-2">Pack de Interés</label>
+                    <select class="w-full bg-black border border-white/10 text-white px-4 py-3 focus:outline-none focus:border-mexc transition font-light">
+                        <option>Comunidad MEXC ($32 USD)</option>
+                        <option>VIP Luncheon ($40 USD)</option>
+                        <option>Evento Custom</option>
+                    </select>
+                </div>
+                <button type="button" class="w-full bg-white text-black font-bold py-4 hover:bg-mexc hover:text-white transition duration-300 uppercase tracking-[0.2em] text-xs">
+                    Solicitar Reserva
+                </button>
+            </form>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-md mx-auto mb-16">
+                <a href="https://wa.link/cec2di" target="_blank" class="flex items-center justify-center gap-3 py-3 border border-gold/30 text-gold hover:bg-gold hover:text-black transition-all rounded-sm">
+                    <i data-lucide="message-circle" class="w-4 h-4"></i>
+                    <span class="text-[10px] font-bold tracking-[0.2em] uppercase">Asesor Senior</span>
+                </a>
+                <a href="https://wa.link/vvole6" target="_blank" class="flex items-center justify-center gap-3 py-3 border border-gold/30 text-gold hover:bg-gold hover:text-black transition-all rounded-sm">
+                    <i data-lucide="message-circle" class="w-4 h-4"></i>
+                    <span class="text-[10px] font-bold tracking-[0.2em] uppercase">Eventos VIP</span>
+                </a>
+            </div>
+
+            <div class="mt-20 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-center items-center gap-6 opacity-40">
+                <img class="h-6" src="https://www.bruder.com.co/wp-content/uploads/bruder-cerveceria-logo-w.png" alt="Bruder">
+                <span class="text-white text-xl">×</span>
+                <img src="https://assets.bitdegree.org/images/mexc-review-square-logo.png?tr=w-250" alt="MEXC Logo" class="h-10 w-auto rounded-md logo-white">
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón Flotante -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <div id="premium-float" class="bg-mexc text-white rounded-[30px] shadow-2xl transition-all duration-300 overflow-hidden w-auto mexc-glow">
+            <button onclick="togglePremiumFloat()" class="flex items-center gap-3 px-6 py-4 w-full hover:bg-black/10 transition-colors">
+                <i data-lucide="message-circle" class="w-6 h-6"></i>
+                <div class="flex flex-col items-start mr-2">
+                    <span class="text-[10px] uppercase tracking-widest font-bold">Reserva Directa</span>
+                </div>
+                <i data-lucide="chevron-up" id="float-chevron" class="w-4 h-4 transition-transform duration-300"></i>
+            </button>
+            <div id="float-content" class="max-h-0 transition-all duration-500 ease-in-out bg-black/10 overflow-hidden">
+                <div class="p-2 space-y-1">
+                     <a href="https://wa.link/cec2di" target="_blank" class="flex items-center justify-between px-4 py-3 rounded-xl hover:bg-white/20 transition-colors">
+                        <span class="text-[10px] font-bold uppercase">Asesor Senior</span>
+                        <i data-lucide="arrow-right" class="w-3 h-3"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function togglePremiumFloat() {
+            const content = document.getElementById('float-content');
+            const chevron = document.getElementById('float-chevron');
+            if (content.style.maxHeight) {
+                content.style.maxHeight = null;
+                chevron.classList.remove('rotate-180');
+            } else {
+                content.style.maxHeight = content.scrollHeight + "px";
+                chevron.classList.add('rotate-180');
+            }
+        }
+        lucide.createIcons();
+    </script>
+</body>
+</html>
